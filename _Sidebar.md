@@ -30,4 +30,4 @@
 - [How to Use This Wiki](How-to-Use-This-Wiki)
 - [Changelog](https://github.com/visigothicreign/Symphonia_Tensegrity_Engine/blob/main/CHANGELOG.md)
 
-[A name is the vessel. The graph is the formal structure.](Home)
+**[A name is the vessel. The graph is the formal structure.](Home)**
