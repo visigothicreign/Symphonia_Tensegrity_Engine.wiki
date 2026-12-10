@@ -20,3 +20,4 @@ Try the bridge in the [Resonant Dynamics Laboratory](Resonant-Dynamics-Laborator
 **Important:** a generated candidate is not a certified Resonance Zero. Definitions are formal rule-based proposals, not a requirement that all inhabitants experience the same meaning. Xen++ is a release/failure mode, not a higher successful coordinate.
 
 No screenshots are included in this first text-only guide; controls are named from the v3.1.1 source.
+**End of Page**
