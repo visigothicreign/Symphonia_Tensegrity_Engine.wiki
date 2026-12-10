@@ -70,4 +70,3 @@ Keep these levels distinct:
 
 - [Related independent research](Related-Research)
 - [Public engine website](https://visigothicreign.github.io/Symphonia_Tensegrity_Engine/)
-**End of Page**
